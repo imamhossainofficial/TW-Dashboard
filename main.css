@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@theme {
+  --breakpoint-tb: 430px;
+  --breakpoint-md: 721px;
+  --breakpoint-2md: 1000px;
+  --breakpoint-lg: 1600px;
+  --breakpoint-2lg: 1900px;
+}
+
+.product-card {
+  @apply w-[32%] bg-white h-auto flex justify-start p-2 flex-col items-center;
+}
+.card-img {
+  @apply w-[120px] h-20 tb:h-[120px] object-contain lg:h-[230px] lg:w-[200px];
+}
+.card-section {
+  @apply flex w-[100%] justify-between my-2 flex-wrap items-center;
+}
+.card-product-name {
+  @apply text-violet-950 text-sm tb:text-xl font-bold lg:text-2xl;
+}
+.card-product-price {
+  @apply text-base tb:text-xl font-semibold text-blue-800 px-2 whitespace-nowrap lg:text-2xl;
+}
+
+.tr {
+  @apply border-b border-gray-300;
+}
+.td {
+  @apply px-0.5 tb:text-lg text-sm md:px-3 py-2 text-left lg:text-3xl lg:my-6;
+}
+.td-info {
+  @apply px-1.5 tb:text-lg text-sm md:px-3 py-2 text-left max-w-55 md:max-w-[320px] wrap-break-word whitespace-normal lg:text-3xl lg:my-6;
+}
+.td-id {
+  @apply text-center;
+}
+.delete-btn {
+  @apply bg-blue-700 text-white p-1 rounded-md cursor-pointer  text-sm  ml-1 tb:ml-3 lg:text-3xl lg:my-6;
+}
+
+.order-tr{
+  @apply bg-white;
+}

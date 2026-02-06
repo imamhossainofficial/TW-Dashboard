@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="output.css" />
+  </head>
+  <body>
+    <div class="flex flex-col bg-gray-400 w-full h-auto lg:h-screen">
+      <div class="w-full md:p-3 flex 2md:flex-row flex-col tb:gap-y-10">
+        <div
+          class="flex flex-col md:flex-row w-full 2md:w-180 shrink md:h-130 lg:w-[55vw] lg:h-[55vh]"
+        >
+          <div class="bg-indigo-900 px-4 md:px-5 pb-3 text-center">
+            <h1
+              class="py-3 tb:py-5 text-white font-bold lg:text-4xl text-2xl text-center"
+            >
+              Dashboard
+            </h1>
+
+            <a
+              class="text-white lg:text-2xl tb:text-md text-sm mb-3 inline md:flex pr-3"
+              href="#dashboard"
+            >
+              Dashboard
+            </a>
+            <a
+              class="text-white lg:text-2xl tb:text-md text-sm mb-3 inline md:flex pr-3"
+              href="#user"
+              >Users</a
+            >
+
+            <a
+              class="text-white lg:text-2xl tb:text-md text-sm mb-3 inline md:flex pr-3"
+              href="#products"
+            >
+              Products
+            </a>
+            <a
+              class="text-white lg:text-2xl tb:text-md text-sm mb-3 inline md:flex"
+              href="#order"
+            >
+              Orders
+            </a>
+          </div>
+          <div
+            class="w-full bg-gray-100 flex-col flex items-center pb-6 tb:pb-1 h-auto"
+          >
+            <nav
+              class="flex justify-between w-full px-5 py-3 border-b border-gray-400 items-center"
+            >
+              <h1 class="text-base tb:text-xl font-bold mx-1.5 lg:text-4xl">
+                Admin Dashboard
+              </h1>
+              <input
+                type="search"
+                name="search1"
+                id="search1"
+                placeholder="Search"
+                class="border rounded-md px-3 h-6 border-gray-300 w-35 lg:w-60 lg:h-9 lg:text-2xl"
+              />
+            </nav>
+            <div class="w-[95%] flex py-3 p-5 justify-between gap-1">
+              <div class="bg-white p-1.5 md:p-5 shadow-md rounded-md">
+                <p
+                  class="text-sm tb:text-xl font-semibold text-center lg:text-3xl"
+                >
+                  Total Users
+                </p>
+                <h1
+                  class="text-center font-semibold lg:text-3xl text-2xl text-blue-800"
+                >
+                  650
+                </h1>
+              </div>
+              <div class="bg-white p-1.5 md:p-5 shadow-md rounded-md">
+                <p
+                  class="text-sm tb:text-xl font-semibold text-center lg:text-3xl"
+                >
+                  Total Products
+                </p>
+                <h1
+                  class="text-center font-semibold lg:text-3xl text-2xl text-amber-800"
+                >
+                  50
+                </h1>
+              </div>
+              <div class="bg-white p-1.5 md:p-5 shadow-md rounded-md">
+                <p
+                  class="text-sm tb:text-xl font-semibold text-center lg:text-3xl"
+                >
+                  Total Orders
+                </p>
+                <h1
+                  class="text-center font-semibold lg:text-3xl text-2xl text-emerald-600"
+                >
+                  150
+                </h1>
+              </div>
+            </div>
+            <section
+              class="w-[91%] lg:h-95 h-70 lg:py-6 lg:mt-3 py-3 md:p-5 mb-3 bg-white shadow-2xl rounded-xl"
+            >
+              <h1 class="px-5 font-semibold lg:text-3xl">Orders Overview</h1>
+              <hr class="w-[95%] mt-1.5 text-gray-500 mx-auto" />
+              <div class="relative lg:text-3xl">
+                <div class="p-5 pb-0 flex flex-col">
+                  <span class="py-1 flex flex-row items-center"
+                    >35
+                    <hr class="inline w-[95%] ml-6 text-gray-500"
+                  /></span>
+                  <span class="py-1 flex flex-row items-center"
+                    >25
+                    <hr class="inline w-[95%] ml-6 text-gray-500"
+                  /></span>
+                  <span class="py-1 flex flex-row items-center"
+                    >20
+                    <hr class="inline w-[95%] ml-6 text-gray-500"
+                  /></span>
+                  <span class="py-0.5 flex flex-row items-center"
+                    >15
+                    <hr class="inline w-[95%] ml-6 text-gray-500"
+                  /></span>
+                  <span class="py-1 flex flex-row items-center"
+                    >0
+                    <hr class="inline w-[95%] ml-7 text-gray-500"
+                  /></span>
+                </div>
+
+                <div
+                  class="flex gap-2.5 tb:gap-8 md:gap-7.5 pl-14.5 relative z-20"
+                >
+                  <p>Jan</p>
+                  <p>Feb</p>
+                  <p>Mar</p>
+                  <p>Apr</p>
+                  <p>May</p>
+                  <div class="flex">
+                    <div
+                      class="bg-blue-500 w-5 tb:w-8 h-10 absolute bottom-10 lg:bottom-14 lg:left-17 left-15 tb:left-15 z-10"
+                    ></div>
+                    <div
+                      class="bg-blue-500 w-5 tb:w-8 h-15 absolute bottom-10 lg:bottom-14 lg:left-35 left-24 tb:left-28"
+                    ></div>
+                    <div
+                      class="bg-blue-500 w-5 tb:w-8 h-25 absolute bottom-10 lg:bottom-14 lg:left-55 left-33 tb:left-40"
+                    ></div>
+                    <div
+                      class="bg-blue-500 w-5 tb:w-8 h-20 absolute bottom-10 lg:bottom-14 lg:left-75 left-42 tb:left-55"
+                    ></div>
+                    <div
+                      class="bg-blue-500 w-5 tb:w-8 h-25 absolute bottom-10 lg:bottom-14 lg:left-95 left-51 tb:left-70"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <div
+          class="w-full 2md:w-[50vw] bg-gray-200 h-auto 2md:h-130 2md:mx-2 my-3.5 2md:my-0 pb-10 lg:h-[50vh]"
+          id="user"
+        >
+          <nav class="bg-blue-900">
+            <p
+              class="text-2xl font-bold text-white py-2 text-center lg:text-4xl"
+            >
+              User Section
+            </p>
+          </nav>
+          <p
+            class="p-2.5 pl-8 text-xl font-semibold lg:text-3xl lg:font-bold lg:pl-15 lg:py-4"
+          >
+            User List
+          </p>
+          <hr class="w-[90%] mx-auto text-gray-400 mb-7" />
+          <table
+            class="w-[90%] table-fixed mx-auto lg:text-3xl bg-amber-50 overflow-hidden rounded-md"
+          >
+            <thead>
+              <tr class="bg-gray-400">
+                <th colspan="1" class="w-12 px-2 py-2 text-left">ID</th>
+                <th colspan="1" class="px-1.5 md:px-3 py-2 text-left">Name</th>
+                <th colspan="2" class="px-1.5 md:px-3 py-2 text-left">Email</th>
+                <th colspan="1" class="px-1.5 md:px-3 py-2 text-left">
+                  Action
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="tr">
+                <td class="td td-id" colspan="1">1</td>
+                <td class="td" colspan="1">Jhon</td>
+                <td class="td-info" colspan="2">jhon@example.com</td>
+                <td colspan="1">
+                  <button class="delete-btn">Delete</button>
+                </td>
+              </tr>
+              <tr class="tr">
+                <td class="td td-id" colspan="1">2</td>
+                <td class="td" colspan="1">Jane</td>
+                <td class="td-info" colspan="2">jane@example.com</td>
+                <td colspan="1">
+                  <button class="delete-btn">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="td td-id" colspan="1">3</td>
+                <td class="td" colspan="1">Mark</td>
+                <td class="td-info" colspan="2">mark@example.com</td>
+                <td colspan="1">
+                  <button class="delete-btn">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="td td-id" colspan="1">4</td>
+                <td class="td" colspan="1">Imam</td>
+                <td class="td-info" colspan="2">imam@example.com</td>
+                <td colspan="1">
+                  <button class="delete-btn">Delete</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="w-full md:p-3 flex 2md:flex-row flex-col tb:gap-y-10 gap-3 h-auto" id="products" >
+        <div class="w-full 2md:w-[48vw] bg-gray-200 h-auto 2md:my-0 pb-10">
+          <nav class="bg-blue-900">
+            <h1
+              class="text-2xl font-bold text-white py-2 text-center lg:text-4xl"
+            >
+              Products Section
+            </h1>
+          </nav>
+          <div class="flex justify-between w-[95%] items-center my-1.5">
+            <h2
+              class="p-2.5 pl-8.5 text-xl font-semibold lg:text-3xl lg:font-bold lg:pl-15 lg:py-4"
+            >
+              Products
+            </h2>
+            <button
+              class="p-1.5 bg-blue-700 h-auto rounded-md cursor-pointer text-white font-semibold active:bg-blue-950" id="addProductBtn"
+            >
+              Add Product
+            </button>
+            <div id="productForm" style="display: none; margin-top: 15px">
+              <input
+                type="file"
+                id="productImage"
+                accept="image/*"
+              /><br /><br />
+              <input
+                type="text"
+                id="productName"
+                placeholder="Product Name"
+              /><br /><br />
+              <input
+                type="number"
+                id="productPrice"
+                placeholder="Price"
+              /><br /><br />
+              <button id="saveProduct">Save Product</button>
+            </div>
+          </div>
+          <hr class="w-[95%] mx-auto text-gray-400" />
+          <section
+            class="flex gap-1.5 tb:gap-3 my-2.5 w-[95%] mx-auto flex-2 pb-6"
+          >
+            <div class="product-card">
+              <img src="laptop.png" class="card-img" />
+              <section class="card-section">
+                <h1 class="card-product-name">Laptop</h1>
+                <h1 class="card-product-price">$899</h1>
+              </section>
+            </div>
+            <div class="product-card">
+              <img src="smartphone.png" class="card-img" />
+              <section class="card-section">
+                <h1 class="card-product-name">Smartphone</h1>
+                <h1 class="card-product-price">$499</h1>
+              </section>
+            </div>
+            <div class="product-card">
+              <img src="headphone.png" class="card-img" />
+              <section class="card-section">
+                <h1 class="card-product-name">Headphone</h1>
+                <h1 class="card-product-price">$99</h1>
+              </section>
+            </div>
+          </section>
+        </div>
+        <div class="w-full 2md:w-[48vw] bg-gray-200 h-auto 2md:my-0 pb-10" id="order">
+          <nav class="bg-blue-900">
+            <h1
+              class="text-2xl font-bold text-white py-2 text-center lg:text-4xl"
+            >
+              Orders Section
+            </h1>
+          </nav>
+          <h2
+            class="p-3.5 pl-8.5 text-xl font-semibold lg:text-3xl lg:font-bold lg:pl-15 lg:py-4"
+          >
+            Orders List
+          </h2>
+          <hr class="w-[95%] mx-auto text-gray-400" />
+          <table
+            class="w-[90%] px-10 mx-auto my-3 table-fixed overflow-hidden rounded-md"
+          >
+            <thead>
+              <tr class="bg-gray-400">
+                <th class="lg:text-3xl p-2">Order ID</th>
+                <th class="lg:text-3xl p-2">Customer</th>
+                <th class="lg:text-3xl p-2">Amount</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody class="text-center">
+              <tr class="order-tr border-b border-gray-400">
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">#101</td>
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">Imam</td>
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">$499</td>
+                <td><button class="delete-btn">Delete</button></td>
+              </tr>
+              <tr class="order-tr border-b border-gray-400">
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">#102</td>
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">Risan</td>
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">$99</td>
+                <td><button class="delete-btn">Delete</button></td>
+              </tr>
+              <tr class="order-tr">
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">#103</td>
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">Hiba</td>
+                <td class="text-base tb:text-md lg:text-2xl py-3.5">$899</td>
+                <td><button class="delete-btn">Delete</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
